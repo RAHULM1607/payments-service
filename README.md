@@ -1,5 +1,5 @@
 # Payments Service
-Internal Java service for processing payments and validating refunds.
+Branch A Java service for processing payments and validating refunds.
 
 ## Workflow
 - Feature branches are created from `main`

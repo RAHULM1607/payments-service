@@ -7,7 +7,7 @@ public class paymentService {
         if (payment == null || payment.getAmount().compareTo(BigDecimal.ZERO) <= 0) {
             return false;
         }
-        payment.setStatus("COMPLETED");
+        payment.setStatus("SETTLED_A");
         return true;
     }
 }
